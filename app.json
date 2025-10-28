@@ -2,7 +2,7 @@
   "expo": {
     "name": "VERMAX",
     "slug": "vermax2025",
-    "version": "1.0.3",
+    "version": "1.0.2",
     "orientation": "portrait",
     "icon": "./assets/images/logo-removebg-preview_p22obg.png",
     "splash": {
@@ -35,7 +35,7 @@
         "android.permission.INTERNET"
       ],
       "package": "com.mohadoudou.vermaxnext",
-      "versionCode": 3
+      "versionCode": 2
     },
     "web": {
       "bundler": "metro",
